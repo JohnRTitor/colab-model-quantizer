@@ -1,0 +1,26 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Model Checkpoints & Offload
+checkpoints/
+offload_quant/
+*.safetensors
+*.bin
+*.pt
+*.zip
+
+# Hugging Face & Cache
+.cache/
+hf_cache/
+
+# OS Specific
+.DS_Store
+Thumbs.db

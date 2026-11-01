@@ -1,0 +1,19 @@
+[project]
+name = "colab-model-quantizer"
+version = "1.0.0"
+description = "Universal INT4 (W4A16) & INT8 (W8A16) Safetensors Streaming Quantizer for Google Colab using TorchAO"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "torch>=2.4.0",
+    "torchvision",
+    "transformers>=4.48.0",
+    "torchao>=0.8.0",
+    "accelerate>=0.33.0",
+    "safetensors>=0.4.3",
+    "huggingface-hub>=0.23.0",
+    "tqdm>=4.66.0",
+]
+
+[tool.uv]
+package = false
